@@ -1,0 +1,25 @@
+{
+  "name": "game-engine-core",
+  "version": "1.0.0",
+  "description": "A modular game engine core with ECS, rendering, and game systems",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory .",
+    "dev": "python3 -m http.server 8080 --directory .",
+    "build": "echo 'No build process defined - this is a vanilla JS project'",
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests defined'"
+  },
+  "keywords": [
+    "game-engine",
+    "ecs",
+    "javascript",
+    "canvas",
+    "2d"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
