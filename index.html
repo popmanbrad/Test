@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Engine</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+        
+        #gameCanvas {
+            display: block;
+            background: #001122;
+        }
+        
+        #debugOverlay {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: #00ff00;
+            font-family: monospace;
+            font-size: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+            display: none;
+        }
+        
+        #controls {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: white;
+            font-size: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    <div id="debugOverlay">
+        <div>FPS: <span id="fps">0</span></div>
+        <div>Entities: <span id="entityCount">0</span></div>
+        <div>Camera: <span id="cameraPos">0, 0</span></div>
+        <div>Zoom: <span id="zoomLevel">1.0</span></div>
+        <div>Time Scale: <span id="timeScale">1.0</span></div>
+    </div>
+    <div id="controls">
+        <div>SPACE: Pause/Resume</div>
+        <div>D: Toggle Debug</div>
+        <div>WASD/Arrow Keys: Pan Camera</div>
+        <div>Q/E: Zoom In/Out</div>
+        <div>1/2: Speed Up/Down</div>
+    </div>
+    
+    <script type="module" src="client/src/main.js"></script>
+</body>
+</html>
