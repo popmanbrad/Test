@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Engine</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #000;
+        color: #fff;
+        overflow: hidden;
+      }
+      
+      #gameCanvas {
+        display: block;
+        background: #1a1a2e;
+        cursor: crosshair;
+      }
+      
+      #ui {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        font-size: 14px;
+        font-family: monospace;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+        pointer-events: none;
+        z-index: 10;
+      }
+      
+      .debug-info {
+        background: rgba(0,0,0,0.7);
+        padding: 8px;
+        border-radius: 4px;
+        margin-bottom: 8px;
+      }
+      
+      .controls {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        background: rgba(0,0,0,0.7);
+        padding: 8px;
+        border-radius: 4px;
+        font-size: 12px;
+        pointer-events: none;
+        z-index: 10;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="gameCanvas"></canvas>
+    <div id="ui">
+      <div class="debug-info" id="debugInfo">
+        <div>FPS: <span id="fps">60</span></div>
+        <div>Entities: <span id="entityCount">0</span></div>
+        <div>Time: <span id="gameTime">0.00</span>s</div>
+        <div>Camera: (<span id="cameraX">0</span>, <span id="cameraY">0</span>) Zoom: <span id="cameraZoom">1.0</span></div>
+      </div>
+    </div>
+    <div class="controls">
+      <div><strong>Controls:</strong></div>
+      <div>SPACE: Pause/Resume</div>
+      <div>D: Toggle Debug</div>
+      <div>WASD/Arrows: Pan Camera</div>
+      <div>Q/E: Zoom In/Out</div>
+      <div>1/2: Time Scale</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
